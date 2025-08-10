@@ -1,0 +1,150 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Servicio a Domicilio</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+    <!--cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+    <link rel="stylesheet" href="stylemenucli.css"/>
+</head>
+<body>
+
+    <header class="header">
+        
+        <img class="logo" src="IMG/img16.jpg.png">
+        <nav class="barradenavegacion">
+            <a href="#">INICIO</a>
+            <a href="#comidasrapidas">COMIDAS RÁPIDAS</a>
+            <a href="#bebidas">BEBIDAS</a>
+            <a href="indexCli.html#seccioncontacto">CONTACTO</a>
+            <a href="indexCli.html#secciontestimonio">TESTIMONIOS</a>
+        </nav>
+        <div class="iconos">
+            <div class="fas fa-bars" id="menu-btn"></div>
+            <div class="fas fa-search" id="search-btn"></div>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+        </div>
+
+        <form action="" class="search-form">
+            <input type="search" id="search-box" placeholder="Buscar...">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="shopping-cart"></div>
+    </header>
+
+    <section class="principal">
+        <h3>MENÚ CHARCUTERÍA CANAÁN</h3>
+    </section>
+
+    <section class="comidas" id="comidasrapidas">
+        <h1 class="titulo"> COMIDAS <span>RÁPIDAS</span> </h1>
+        <div class="swiper comidasslider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="IMG/img2.jpg.png">
+                    <h3>PERRITO MÁXIMO</h3>
+                    <p>"Pan suave, salchica de ternera,</p>
+                    <p>lechuga crespa, papas fosforito,</p>
+                    <p>salsas, tocineta encurtida, cebolla</p>
+                    <p>caramelizada, pepinillos, pico de gallo"</p>
+                    <div class="precio">$17.000</div>
+                    <div class="estrellas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="boton1" onclick="agregarAlCarrito('PERRITO MÁXIMO', 17000, 'IMG/img2.jpg.png',1)">AGREGAR AL CARRITO</button>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="IMG/img5.jpg.png">
+                    <h3>PAPAS LOCAS</h3>
+                    <p>"Papas crujientes, acompañadas con</p>
+                    <p>lo que te gusta,te ofrecemos adicción</p>
+                    <p>de salsas"</p>
+                    <div class="precio">$8.000</div>
+                    <div class="estrellas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="boton1" onclick="agregarAlCarrito('PAPAS LOCAS', 8000, 'IMG/img5.jpg.png',2)">AGREGAR AL CARRITO</button>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="IMG/img1.jpg.png">
+                    <h3>HAMBURGUESA HOT</h3>
+                    <p>"Carne jugosa, lechuga crespa, encurtido</p>
+                    <p>de tocineta, pan artesanal, queso fresco,</p>
+                    <p>salsas, piña asada"</p>
+                    <div class="precio">$15.000</div>
+                    <div class="estrellas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="boton1" onclick="agregarAlCarrito('HAMBURGUESA HOT', 15000, 'IMG/img1.jpg.png',3)">AGREGAR AL CARRITO</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bebidas" id="bebidas">
+        <h1 class="titulo2">BEBIDAS <span>COCTELES</span> </h1>
+        <div class="swiper bebidasslider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="IMG/img11.jpg.png">
+                    <h3>REFRESCOOL</h3>
+                    <div class="precio">$5.000</div>
+                    <div class="estrellas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="boton1" onclick="agregarAlCarrito('REFRESCOOL', 5000, 'IMG/img11.jpg.png',1)">AGREGAR AL CARRITO</button>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="IMG/img33.jpg.png">
+                    <h3>TRÍOFUSIÓN</h3>
+                    <div class="precio">$15.000</div>
+                    <div class="estrellas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="boton1" onclick="agregarAlCarrito('TRÍOFUSIÓN', 15000, 'IMG/img33.jpg.png',2)">AGREGAR AL CARRITO</button>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="IMG/img19.jpg.png">
+                    <h3>COCTELICE</h3>
+                    <div class="precio">$10.000</div>
+                    <div class="estrellas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="boton1" onclick="agregarAlCarrito('COCTELICE', 10000, 'IMG/img19.jpg.png',3)">AGREGAR AL CARRITO</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="carrito.js"></script>
+    <script src="docmenuCli.js"></script>
+</body>
+</html>
